@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rma7589-spec.github.io/chilmyodang/sitemap.xml
